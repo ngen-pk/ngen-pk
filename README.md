@@ -6,7 +6,7 @@
   <a href="https://github.com/ngen-lab/ngen-lab/">
     <img src="https://komarev.com/ghpvc/?username=ngen-lab" alt="ngen-lab" />
   </a>
-  <a href="http://twitter.com/ngen_lab">
+  <a href="https://x.com/i/user/1573648712685191168">
     <img height="20" src="https://img.shields.io/twitter/follow/ngen_lab?label=Twitter&logo=twitter&style=flat" />
   </a>
   <a href="https://github.com/ngen-lab">
