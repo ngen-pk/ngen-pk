@@ -1,16 +1,16 @@
 <h1 align="center">
-  👋 Hi, I’m ngen-rng
+  👋 Hi, I’m ngen-lab
 </h1>
 
 <p align="left">
-  <a href="https://github.com/ngen-rng/ngen-rng/">
-    <img src="https://komarev.com/ghpvc/?username=ngen-rng" alt="ngen-rng" />
+  <a href="https://github.com/ngen-lab/ngen-lab/">
+    <img src="https://komarev.com/ghpvc/?username=ngen-lab" alt="ngen-lab" />
   </a>
-  <a href="http://twitter.com/ngen_rng">
-    <img height="20" src="https://img.shields.io/twitter/follow/ngen_rng?label=Twitter&logo=twitter&style=flat" />
+  <a href="http://twitter.com/ngen_lab">
+    <img height="20" src="https://img.shields.io/twitter/follow/ngen_lab?label=Twitter&logo=twitter&style=flat" />
   </a>
-  <a href="https://github.com/ngen-rng">
-    <img height="20" src="https://img.shields.io/github/followers/ngen-rng?label=follow&logo=github&style=flat" />
+  <a href="https://github.com/ngen-lab">
+    <img height="20" src="https://img.shields.io/github/followers/ngen-lab?label=follow&logo=github&style=flat" />
   </a>
 </p>
 
@@ -66,14 +66,14 @@
   </a>
 </p>
 <p>
-  <img alt="Top Langs" height="130px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ngen-rng&layout=compact&count_private=true&show_icons=true&show_icons=true&theme=gruvbox" />
+  <img alt="Top Langs" height="130px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ngen-lab&layout=compact&count_private=true&show_icons=true&show_icons=true&theme=gruvbox" />
 </p>
 <p>
-  <img alt="github stats" height="210px" src="https://github-readme-stats.vercel.app/api?username=ngen-rng&count_private=true&show_icons=true&show_icons=true&theme=react" />
+  <img alt="github stats" height="210px" src="https://github-readme-stats.vercel.app/api?username=ngen-lab&count_private=true&show_icons=true&show_icons=true&theme=react" />
 </p>
 <p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ngen-rng&theme=dark" />
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ngen-lab&theme=dark" />
 </p>
 <p>
-  <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ngen-rng&theme=nord_dark" />
+  <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ngen-lab&theme=nord_dark" />
 </p>
